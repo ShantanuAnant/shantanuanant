@@ -1,104 +1,58 @@
-<div align="center">
+<img src="https://ghchart.rshah.org/ShantanuAnant" alt="GitHub contribution chart for ShantanuAnant" width="100%" />
 
-<img src="assets/hero.svg" width="100%" alt="Shantanu Anantwar: messy public data in, clean typed answers out" />
+### Hi, I'm Shantanu.
 
-<br>
+I turn public data that's hard to use into libraries people can `pip install`: Indian stock filings, mutual fund NAVs, election results. I also work on deep learning over relational databases, and I helped make an off-road buggy drive itself.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShantanuAnant/shantanuanant/output/grid-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShantanuAnant/shantanuanant/output/grid.svg" />
-  <img alt="Contribution activity" src="https://raw.githubusercontent.com/ShantanuAnant/shantanuanant/output/grid-dark.svg" width="100%" />
-</picture>
+Currently building [anantsons.com](https://anantsons.com) and [polonomics.in](https://polonomics.in). Reach me at shantanuar28@gmail.com.
 
-<br>
+<table><tr><td valign="top" width="34%">
 
-[![Stanford RelBench](https://img.shields.io/badge/Stanford_RelBench-%233_of_7_recommendation-f5a623?style=flat-square&labelColor=0d1117)](https://github.com/ShantanuAnant/ledger)
-[![nse-xbrl](https://img.shields.io/pypi/v/nse-xbrl?style=flat-square&label=nse-xbrl&labelColor=0d1117&color=39d353&logo=pypi&logoColor=white)](https://pypi.org/project/nse-xbrl/)
-[![mutualfund](https://img.shields.io/pypi/v/mutualfund?style=flat-square&label=mutualfund&labelColor=0d1117&color=3b82f6&logo=pypi&logoColor=white)](https://pypi.org/project/mutualfund/)
-[![Email](https://img.shields.io/badge/say_hello-shantanuar28%40gmail.com-c9d1d9?style=flat-square&labelColor=0d1117&logo=gmail&logoColor=white)](mailto:shantanuar28@gmail.com)
+#### Research
 
-</div>
+**[ledger](https://github.com/ShantanuAnant/ledger)**<br>
+On the **Stanford RelBench** leaderboard. Reads a relational database as a ledger of timestamped events and pretrains one causal transformer for every entity task, with no task labels.
 
-<br>
+3rd of 7 on recommendation (MAP 8.75) · 31/31 tasks valid · [checkpoints](https://huggingface.co/ShantanuAnant/ledger-relbench)
 
-## ✦ Featured work
+</td><td valign="top" width="33%">
 
-<table>
-<tr>
-<td width="33%" valign="top" align="center">
-<a href="https://github.com/ShantanuAnant/ledger"><img src="assets/card-relbench.svg" width="100%" alt="LEDGER, on the Stanford RelBench leaderboard" /></a>
-</td>
-<td width="33%" valign="top" align="center">
-<a href="https://github.com/ShantanuAnant/nse-xbrl"><img src="assets/card-nse.svg" width="100%" alt="nse-xbrl: NSE Integrated Filings to typed Python" /></a>
-</td>
-<td width="33%" valign="top" align="center">
-<a href="https://github.com/ShantanuAnant/mutualfund"><img src="assets/card-mf.svg" width="100%" alt="mutualfund: every Indian mutual fund NAV in one call" /></a>
-</td>
-</tr>
-<tr>
-<td valign="top">
+#### Open source
 
-<sub><b>Accepted on the Stanford RelBench leaderboard.</b> A causal transformer pretrained on window statistics of a database's event stream. The task only appears at readout. Recommendation MAP <b>8.75</b>, 3rd of 7.</sub>
+**[nse-xbrl](https://github.com/ShantanuAnant/nse-xbrl)**<br>
+Parses NSE Integrated Filing XBRL into typed Python: about 100 line items across the IFIndAs taxonomy. Older NSE libraries don't read this format.<br>
+`pip install nse-xbrl`
 
-</td>
-<td valign="top">
+**[mutualfund](https://github.com/ShantanuAnant/mutualfund)**<br>
+The latest NAV of about 14,000 Indian mutual fund schemes from AMFI in one call. No API key, no login.<br>
+`pip install mutualfund`
 
-```python
-from nse_xbrl import FilingResult
-r = FilingResult.from_xbrl(xml, "RELIANCE")
-r.q_revenue, r.q_pat, r.q_ebitda
-```
+</td><td valign="top" width="33%">
 
-</td>
-<td valign="top">
+#### In production
 
-```python
-import mutualfund as mf
-mf.get_nav(119018)   # 1186.883
-mf.get_amc_profile("ICICI Prudential")
-```
+**[anantsons.com](https://anantsons.com)**<br>
+Indian market intelligence: equity, IPO and mutual funds, with NSE, BSE, NFO, MCX and CDS in one live view. Runs on the two libraries.
 
-</td>
-</tr>
-</table>
+**[polonomics.in](https://polonomics.in)**<br>
+Every Lok Sabha election since 1952, plus state results, joined to 1,400+ economic indicators, with constituency maps.
 
-<br>
+</td></tr></table>
 
-## ✦ Off the screen
+#### Off the screen
 
-<a href="https://drive.google.com/file/d/11IyAzc393JxNhcHM4aNpPADcf9kUXFIU/view">
-  <img src="assets/av-baja-card.jpg" width="100%" alt="Self-driving Baja ATV, car A19, SAE BAJA India 2026. Click to watch it drive itself." />
-</a>
+<table><tr><td width="42%" valign="top">
+<a href="https://drive.google.com/file/d/11IyAzc393JxNhcHM4aNpPADcf9kUXFIU/view"><img src="assets/av-baja.jpg" alt="Self-driving Baja ATV, car A19, at SAE BAJA India 2026" width="100%" /></a>
+</td><td valign="top">
 
-<sub>Everything else here is software that never leaves the rack. This one had to work outdoors, on dirt: an off-road Baja buggy converted to drive itself for <b>SAE BAJA India 2026</b>, with a camera on the roll cage, drive-by-wire steering, throttle and brakes, and onboard compute running the control loop. <a href="https://drive.google.com/file/d/11IyAzc393JxNhcHM4aNpPADcf9kUXFIU/view"><b>▶ Watch the run</b></a></sub>
+**Car A19, SAE BAJA India 2026**
 
-<br>
+An off-road Baja buggy we converted to drive itself. A camera on the roll cage sees the track, drive-by-wire actuators handle steering, throttle and brakes, and an onboard computer runs the control loop. There's nobody in the seat.
 
-## ✦ In production
+It's the one project here that had to work outdoors, on dirt.
 
-| | | |
-|:--|:--|:--|
-| 🌐 | **[anantsons.com](https://anantsons.com)** | Indian market intelligence: equity, IPO and mutual funds, with NSE, BSE, NFO, MCX and CDS in one live view. `nse-xbrl` and `mutualfund` run underneath it. |
-| 🗳️ | **[polonomics.in](https://polonomics.in)** | Every Lok Sabha election since 1952 and every state's Vidhan Sabha results, joined to GDP, inflation and 1,400+ economic indicators, with constituency maps. |
+**[▶ Watch it drive itself](https://drive.google.com/file/d/11IyAzc393JxNhcHM4aNpPADcf9kUXFIU/view)**
 
-<br>
+</td></tr></table>
 
-## ✦ Toolbox
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=eab308)
-![PyTorch](https://img.shields.io/badge/PyTorch-0d1117?style=for-the-badge&logo=pytorch&logoColor=ee4c2c)
-![Pandas](https://img.shields.io/badge/Pandas-0d1117?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-0d1117?style=for-the-badge&logo=numpy&logoColor=4d77cf)
-![OpenCV](https://img.shields.io/badge/OpenCV-0d1117?style=for-the-badge&logo=opencv&logoColor=5c3ee8)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=4169e1)
-![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=f7df1e)
-![Linux](https://img.shields.io/badge/Linux-0d1117?style=for-the-badge&logo=linux&logoColor=fcc624)
-
-</div>
-
-<div align="center">
-<br>
-<sub><i>Public data should be one <code>pip install</code> away.</i></sub>
-</div>
+<sub>Python · PyTorch · pandas · OpenCV · PostgreSQL · JavaScript · Linux</sub>
