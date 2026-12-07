@@ -107,7 +107,6 @@ def hero(t):
     b = []
     b.append(f"""<defs>
 <clipPath id="frame"><rect width="{W}" height="{H}" rx="22"/></clipPath>
-<radialGradient id="glow" cx="82%" cy="0%" r="70%"><stop offset="0" stop-color="{t['accent']}" stop-opacity=".16"/><stop offset="1" stop-color="{t['accent']}" stop-opacity="0"/></radialGradient>
 <linearGradient id="fadeR" x1="0" x2="1"><stop offset="0" stop-color="#fff"/><stop offset=".78" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
 <mask id="laneMask" maskUnits="userSpaceOnUse" x="0" y="-70" width="580" height="140"><rect x="6" y="-70" width="574" height="140" fill="url(#fadeR)"/></mask>
 </defs>""")
@@ -117,7 +116,6 @@ def hero(t):
         b.append(f'<line x1="0" y1="{y}" x2="{W}" y2="{y}" stroke="{t["rule"]}" stroke-width="1"/>')
     b.append(f'<line x1="56" y1="0" x2="56" y2="{H}" stroke="{t["accent"]}" stroke-opacity=".38"/>'
              f'<line x1="61" y1="0" x2="61" y2="{H}" stroke="{t["accent"]}" stroke-opacity=".18"/>')
-    b.append(f'<rect width="{W}" height="{H}" fill="url(#glow)"/>')
 
     # header row
     b.append(f'<text x="88" y="76" class="mono muted" font-size="14" letter-spacing="3">DATA LIBRARIES  ·  RELATIONAL DEEP LEARNING  ·  AUTONOMY</text>')
@@ -393,14 +391,14 @@ CARDS = {
 
 def section(t, num, title, note):
     W, H = 1296, 76
-    css = base_css(t) + """.ln{animation:ln 1.2s cubic-bezier(.2,.7,.2,1) both}@keyframes ln{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-.dot{animation:dot 6s linear infinite}@keyframes dot{0%{transform:translateX(0);opacity:0}6%,92%{opacity:1}100%{transform:translateX(1296px);opacity:0}}"""
+    css = base_css(t) + """.ln{animation:ln 1.2s cubic-bezier(.2,.7,.2,1) both}@keyframes ln{from{transform:scaleX(0)}to{transform:scaleX(1)}}"""
     b = (f'<text x="2" y="44" class="mono acc" font-size="17" letter-spacing="1">{num}</text>'
          f'<text x="50" y="46" class="serif ink" font-size="34" font-weight="600" letter-spacing="-.4">{esc(title)}</text>'
          f'<text x="{W - 2}" y="44" text-anchor="end" class="mono muted" font-size="14" letter-spacing="1.5">{esc(note)}</text>'
          f'<rect class="ln" y="66" width="{W}" height="1.5" fill="{t["border"]}"/>'
          f'<rect class="ln" y="65.5" width="42" height="2.5" fill="{t["accent"]}"/>'
-         f'<rect class="dot" x="-60" y="65.5" width="60" height="2.5" rx="1" fill="{t["accent"]}" opacity=".8"/>')
+         + "".join(f'<rect x="{x}" y="{58 if x % 120 == 0 else 61}" width="1.5" height="{8 if x % 120 == 0 else 5}" fill="{t["faint"]}"/>'
+                   for x in range(72, W, 24)))
     return svg(W, H, css, b, f"{num} {title}")
 
 
