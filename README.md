@@ -1,58 +1,57 @@
-<img src="https://ghchart.rshah.org/ShantanuAnant" alt="GitHub contribution chart for ShantanuAnant" width="100%" />
+<div align="center">
 
-### Hi, I'm Shantanu.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" /><img src="assets/hero-dark.svg" alt="Shantanu Anantwar. I turn public data that&#39;s hard to use into libraries people can pip install." width="100%" /></picture>
 
-I turn public data that's hard to use into libraries people can `pip install`: Indian stock filings, mutual fund NAVs, election results. I also work on deep learning over relational databases, and I helped make an off-road buggy drive itself.
+<br><br>
 
-Currently building [anantsons.com](https://anantsons.com) and [polonomics.in](https://polonomics.in). Reach me at shantanuar28@gmail.com.
+Alongside the libraries, I work on deep learning over relational databases, and I helped make an off-road buggy drive itself.
 
-<table><tr><td valign="top" width="34%">
+<a href="https://anantsons.com"><b>anantsons.com</b></a> &nbsp;·&nbsp;
+<a href="https://polonomics.in"><b>polonomics.in</b></a> &nbsp;·&nbsp;
+<a href="https://pypi.org/project/nse-xbrl/">PyPI: nse-xbrl</a> &nbsp;·&nbsp;
+<a href="https://pypi.org/project/mutualfund/">PyPI: mutualfund</a> &nbsp;·&nbsp;
+<a href="https://huggingface.co/ShantanuAnant/ledger-relbench">Hugging Face</a> &nbsp;·&nbsp;
+<a href="mailto:shantanuar28@gmail.com">shantanuar28@gmail.com</a>
 
-#### Research
+<br>
 
-**[ledger](https://github.com/ShantanuAnant/ledger)**<br>
-On the **Stanford RelBench** leaderboard. Reads a relational database as a ledger of timestamped events and pretrains one causal transformer for every entity task, with no task labels.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sec-01-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/sec-01-light.svg" /><img src="assets/sec-01-dark.svg" alt="Research" width="100%" /></picture>
 
-3rd of 7 on recommendation (MAP 8.75) · 31/31 tasks valid · [checkpoints](https://huggingface.co/ShantanuAnant/ledger-relbench)
+<a href="https://github.com/ShantanuAnant/ledger"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-ledger-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-ledger-light.svg" /><img src="assets/card-ledger-dark.svg" alt="ledger: on the Stanford RelBench leaderboard. Reads a relational database as a ledger of timestamped events and pretrains one causal transformer for every entity task, with no task labels. 3rd of 7 on recommendation (MAP 8.75), 31/31 tasks valid." width="100%" /></picture></a>
 
-</td><td valign="top" width="33%">
+<sub><a href="https://github.com/ShantanuAnant/ledger">code</a> &nbsp;·&nbsp; <a href="https://huggingface.co/ShantanuAnant/ledger-relbench">checkpoints</a></sub>
 
-#### Open source
+<br>
 
-**[nse-xbrl](https://github.com/ShantanuAnant/nse-xbrl)**<br>
-Parses NSE Integrated Filing XBRL into typed Python: about 100 line items across the IFIndAs taxonomy. Older NSE libraries don't read this format.<br>
-`pip install nse-xbrl`
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sec-02-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/sec-02-light.svg" /><img src="assets/sec-02-dark.svg" alt="Open source" width="100%" /></picture>
 
-**[mutualfund](https://github.com/ShantanuAnant/mutualfund)**<br>
-The latest NAV of about 14,000 Indian mutual fund schemes from AMFI in one call. No API key, no login.<br>
-`pip install mutualfund`
+<a href="https://github.com/ShantanuAnant/nse-xbrl"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-nse-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-nse-light.svg" /><img src="assets/card-nse-dark.svg" alt="nse-xbrl: parses NSE Integrated Filing XBRL into typed Python, about 100 line items across the IFIndAs taxonomy. pip install nse-xbrl" width="410" /></picture></a>
+<a href="https://github.com/ShantanuAnant/mutualfund"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-mf-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-mf-light.svg" /><img src="assets/card-mf-dark.svg" alt="mutualfund: the latest NAV of about 14,000 Indian mutual fund schemes from AMFI in one call. No API key, no login. pip install mutualfund" width="410" /></picture></a>
 
-</td><td valign="top" width="33%">
+<br>
 
-#### In production
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sec-03-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/sec-03-light.svg" /><img src="assets/sec-03-dark.svg" alt="In production" width="100%" /></picture>
 
-**[anantsons.com](https://anantsons.com)**<br>
-Indian market intelligence: equity, IPO and mutual funds, with NSE, BSE, NFO, MCX and CDS in one live view. Runs on the two libraries.
+<a href="https://anantsons.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-anantsons-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-anantsons-light.svg" /><img src="assets/card-anantsons-dark.svg" alt="anantsons.com: Indian market intelligence. Equity, IPO and mutual funds, with NSE, BSE, NFO, MCX and CDS in one live view. Runs on the two libraries." width="410" /></picture></a>
+<a href="https://polonomics.in"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-polonomics-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-polonomics-light.svg" /><img src="assets/card-polonomics-dark.svg" alt="polonomics.in: every Lok Sabha election since 1952, plus state results, joined to 1,400+ economic indicators, with constituency maps." width="410" /></picture></a>
 
-**[polonomics.in](https://polonomics.in)**<br>
-Every Lok Sabha election since 1952, plus state results, joined to 1,400+ economic indicators, with constituency maps.
+<br>
 
-</td></tr></table>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sec-04-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/sec-04-light.svg" /><img src="assets/sec-04-dark.svg" alt="Off the screen" width="100%" /></picture>
 
-#### Off the screen
+<a href="https://drive.google.com/file/d/11IyAzc393JxNhcHM4aNpPADcf9kUXFIU/view"><img src="assets/av-baja.webp" alt="Self-driving Baja ATV, car A19, at SAE BAJA India 2026" width="291" /></a>
+<a href="https://drive.google.com/file/d/11IyAzc393JxNhcHM4aNpPADcf9kUXFIU/view"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-baja-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-baja-light.svg" /><img src="assets/card-baja-dark.svg" alt="Car A19, SAE BAJA India 2026: an off-road Baja buggy we converted to drive itself. A camera on the roll cage sees the track, drive-by-wire actuators handle steering, throttle and brakes, and an onboard computer runs the control loop. Watch it drive itself." width="520" /></picture></a>
 
-<table><tr><td width="42%" valign="top">
-<a href="https://drive.google.com/file/d/11IyAzc393JxNhcHM4aNpPADcf9kUXFIU/view"><img src="assets/av-baja.jpg" alt="Self-driving Baja ATV, car A19, at SAE BAJA India 2026" width="100%" /></a>
-</td><td valign="top">
+<br>
 
-**Car A19, SAE BAJA India 2026**
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sec-05-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/sec-05-light.svg" /><img src="assets/sec-05-dark.svg" alt="Activity" width="100%" /></picture>
 
-An off-road Baja buggy we converted to drive itself. A camera on the roll cage sees the track, drive-by-wire actuators handle steering, throttle and brakes, and an onboard computer runs the control loop. There's nobody in the seat.
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShantanuAnant/shantanuanant/output/grid-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShantanuAnant/shantanuanant/output/grid.svg" /><img src="https://raw.githubusercontent.com/ShantanuAnant/shantanuanant/output/grid-dark.svg" alt="Contribution activity, last 12 months" width="100%" /></picture>
 
-It's the one project here that had to work outdoors, on dirt.
+<br><br>
 
-**[▶ Watch it drive itself](https://drive.google.com/file/d/11IyAzc393JxNhcHM4aNpPADcf9kUXFIU/view)**
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg" /><img src="assets/footer-dark.svg" alt="Python · PyTorch · pandas · OpenCV · PostgreSQL · JavaScript · Linux" width="100%" /></picture>
 
-</td></tr></table>
+<sub>Hand-written animated SVGs, built by <a href="scripts/build.py"><code>scripts/build.py</code></a> &nbsp;·&nbsp; contribution grid by <a href="https://github.com/Platane/snk">Platane/snk</a></sub>
 
-<sub>Python · PyTorch · pandas · OpenCV · PostgreSQL · JavaScript · Linux</sub>
+</div>
