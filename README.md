@@ -11,7 +11,7 @@ Alongside the libraries, I work on deep learning over relational databases, and 
 <a href="https://pypi.org/project/nse-xbrl/">PyPI: nse-xbrl</a> &nbsp;·&nbsp;
 <a href="https://pypi.org/project/mutualfund/">PyPI: mutualfund</a> &nbsp;·&nbsp;
 <a href="https://huggingface.co/ShantanuAnant/ledger-relbench">Hugging Face</a> &nbsp;·&nbsp;
-<a href="mailto:shantanuar28@gmail.com">shantanuar28@gmail.com</a>
+<a href="mailto:anantwarshantanu@gmail.com">anantwarshantanu@gmail.com</a>
 
 <br>
 
